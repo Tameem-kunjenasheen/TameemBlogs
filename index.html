@@ -84,7 +84,50 @@ button{
  // -------------------
 
 
-Here is a more professional and clear version of your email:
+Here is the CR content in a simple and professional format.
+
+1. CR Title
+
+Firewall Port Opening for E-Tadawul Pre-Production – Price Stream Connectivity
+
+2. Justification
+
+Firewall connectivity needs to be enabled between the E-Tadawul Pre-Production environment and the required destination servers to establish Price Stream connectivity.
+
+This change is required to ensure seamless communication and proper integration of the Price Stream service in the Pre-Production environment.
+
+3. Implementation Plan
+
+1. Obtain the required firewall approvals.
+2. Configure the firewall rules to allow the required source and destination IPs and ports.
+3. Verify network connectivity between the E-Tadawul Pre-Production servers and the destination servers.
+4. Coordinate with the concerned teams to validate Price Stream connectivity.
+5. Confirm that the Price Stream service is working as expected.
+
+4. Business Impact
+
+This change is required to enable Price Stream connectivity in the E-Tadawul Pre-Production environment. It will support integration testing and validation before production implementation.
+
+5. Technical Impact
+
+Firewall rules will be updated to allow communication between the specified source and destination IPs over the required ports. No application code changes are required.
+
+6. Backout Plan
+
+If any connectivity issues occur after implementation, revert the newly added firewall rules and restore the previous firewall configuration.
+
+7. Post Implementation Verification Plan
+
+1. Verify connectivity between the source and destination IPs.
+2. Confirm that the required ports are accessible.
+3. Validate Price Stream connectivity with the E-Tadawul team.
+4. Confirm successful data flow in the Pre-Production environment.
+
+Note: Add the source IP, destination IP, port number, and protocol (TCP/UDP) in the CR’s technical details or firewall matrix.
+
+
+
+ is a more professional and clear version of your email:
 
 Hi Navin,
 
