@@ -84,7 +84,27 @@ button{
  // -------------------Start-----------------
 
 
-4. Business Impact (If Not Implemented)
+Issue Summary:
+
+1. The Business team created a new account and later deleted it.
+2. Subsequently, the Business team requested us to change the account status from Deleted to Active. We completed this activity on an urgent basis.
+3. Although the account was activated in HUB, the IBAN was not reflecting in OMS.
+
+Analysis and Resolution:
+
+1. We analysed the issue and identified an incorrect configuration in the account details.
+2. The account type was incorrectly configured as Individual instead of Company.
+3. We corrected the account configuration and updated the account type to Company.
+4. After making the changes, we successfully verified that the IBAN was reflecting in OMS.
+
+Current Status:
+
+Resolved. The IBAN is now successfully reflecting in OMS after correcting the account configuration.
+
+
+
+
+. Business Impact (If Not Implemented)
 
 Failure to renew the CRMS licence can impact application availability and disrupt business operations. Delay in the WATHQ release will affect the planned integration and availability of WATHQ-related functionality.
 
