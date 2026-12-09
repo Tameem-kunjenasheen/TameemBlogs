@@ -84,7 +84,62 @@ button{
  // -------------------Start-----------------
 
 
-Issue Summary:
+Please find below a professional email covering all the identified issues and requesting the SAS Support Team to investigate and provide a permanent resolution.
+
+Dear SAS Support Team,
+
+We are currently facing multiple issues in the SAS Visual Investigator UAT environment that are impacting our workflow operations and customer onboarding process.
+
+We have tried the available workarounds and troubleshooting steps, but the issues are recurring. Please find the details below:
+
+Issue 1: Service Restart Failure
+
+We attempted to restart the services using the Ansible Automation Platform. However, we are facing issues during the restart process. Some services are starting successfully, while others are failing to start. This process was working fine earlier, but we are now experiencing this issue.
+
+We need your assistance in identifying the root cause and resolving the service restart issue.
+
+Issue 2: Workflow and Case Status Mismatch
+
+We are repeatedly experiencing inconsistencies between the workflow status and case status.
+
+When a case is approved or rejected by the TL, the case status gets updated, but the workflow does not automatically move to the next stage or phase. The case remains at the same stage and continues to be assigned to the TL.
+
+We have also observed that the case version is not getting updated correctly after the TL completes the action.
+
+As suggested by SAS under CS0268472, we implemented the workaround to move all status updates to the end of each node so that failures roll back to the last user action. However, we are still experiencing the same issue.
+
+This is impacting the workflow progression and customer onboarding process.
+
+Issue 3: Job Scheduling – Tenant Not Onboarded Error
+
+While accessing the job scheduling page using the SAS Administrator account, the system displays the error:
+
+“Tenant is not onboarded.”
+
+However, we have verified that the tenant is already onboarded. We have tried several approaches, but the issue remains unresolved, preventing us from scheduling the required jobs.
+
+Request for Support:
+
+We request your team to investigate all the above issues and help us identify the root causes. Please provide the required fixes or a permanent solution to avoid these issues from recurring.
+
+These issues are impacting our UAT activities and business operations. We would appreciate your priority attention and support in resolving them.
+
+We have attached the relevant screenshots and examples for your reference.
+
+Please let us know if any additional logs, details or information are required from our side.
+
+Kind regards,
+Tameem Kunjasheen
+
+My suggestion: Send all three issues in one email with the screenshots attached. Highlight Issue 2 as a priority because it directly impacts workflow progression and customer onboarding.
+
+
+
+
+
+
+
+ Summary:
 
 1. The Business team created a new account and later deleted it.
 2. Subsequently, the Business team requested us to change the account status from Deleted to Active. We completed this activity on an urgent basis.
