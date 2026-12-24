@@ -84,7 +84,148 @@ button{
  // -------------------Start-----------------
 
 
-Here is the corrected and professional version:
+Hi Team,
+
+We are facing frequent Bloomberg disconnections and popup warnings. Bloomberg has recommended upgrading the circuit.
+
+Before proceeding with the upgrade, we would like to understand why the circuit utilisation has increased, especially since we have the same number of users.
+
+Could you please check and provide details on the following:
+
+1. Why has the circuit utilisation increased?
+2. When did the utilisation start increasing?
+3. Can we compare the current usage with previous months?
+4. Is any specific user, application or service consuming more bandwidth?
+5. Are there any network issues, packet drops or high latency?
+6. Have there been any recent changes from the Bloomberg or network side?
+
+We request both teams to investigate this together using the 5 Whys approach and share the findings.
+
+Our objective is to identify the actual reason for the increased usage and agree on a permanent solution before proceeding with the circuit upgrade.
+
+Your support is appreciated.
+
+
+
+
+ Based on our previous discussion on 17 December 2026, the Bloomberg team reported frequent disconnections and popup warnings. They recommended upgrading the Bloomberg circuit. We also discussed that if this issue is not addressed, users will continue facing warnings and disconnections.
+
+Now, before agreeing to a circuit upgrade, I recommend conducting a proper 5 Whys Root Cause Analysis (RCA) with both the SAB Network Team and Bloomberg Team.
+
+The important question is:
+
+Why has circuit utilisation increased when we have the same number of users and no reported increase in users?
+
+1. 5 Whys – Bloomberg Circuit Utilisation
+
+We should investigate the following:
+
+Level	Why?	Questions to ask
+Why 1	Why are users experiencing disconnections and popup warnings?	Is the circuit reaching its maximum bandwidth utilisation?
+Why 2	Why is circuit utilisation high?	What is consuming the additional bandwidth?
+Why 3	Why has bandwidth consumption increased?	Are users generating more traffic, or has application data consumption increased?
+Why 4	Why has traffic increased despite having the same users?	Are there changes in Bloomberg applications, market data subscriptions, additional feeds, background downloads or session activity?
+Why 5	Why was this increase not identified or addressed earlier?	Are there monitoring gaps, capacity planning issues or changes in network configuration?
+
+Important: These are investigation questions, not confirmed root causes. We need technical evidence before concluding.
+
+2. Questions for SAB Network Team
+
+I would ask the SAB team to provide the following:
+
+1. What is the current Bloomberg circuit bandwidth capacity?
+2. What is the current average and peak utilisation?
+3. When did the utilisation start increasing?
+4. Can you share the last 30 days’ utilisation graphs?
+5. Is the circuit reaching 80%, 90% or 100% utilisation during peak hours?
+6. Are there any packet drops, interface errors, latency or network congestion?
+7. Has there been any network configuration change recently?
+8. Can we identify which users, IPs or applications are consuming more bandwidth?
+9. Was the same utilisation observed during previous months?
+
+Most important: Compare the current utilisation with the previous months when users were working without any disconnection issues.
+
+3. Questions for Bloomberg Team
+
+We should also challenge the circuit upgrade recommendation with technical questions.
+
+1. Why is Bloomberg recommending a circuit upgrade?
+2. What is the actual bandwidth requirement based on current usage?
+3. Has Bloomberg identified any increase in traffic from our environment?
+4. Are there any changes in Bloomberg market data feeds or application behaviour?
+5. Can Bloomberg identify whether specific applications or services are generating additional traffic?
+6. Is the issue related to circuit capacity or any other network-related factor?
+7. Can Bloomberg share their bandwidth utilisation and traffic analysis?
+8. What is the recommended bandwidth after the upgrade, and what is the technical justification?
+
+4. Email to SAB and Bloomberg Teams
+
+I suggest sending one email to both teams so that they can investigate together.
+
+Hi Team,
+
+We are currently facing frequent Bloomberg disconnections and popup warnings. As discussed earlier, Bloomberg recommended upgrading the circuit to address this issue.
+
+Before proceeding with the circuit upgrade, we would like to understand the actual root cause of the increased bandwidth utilisation.
+
+We currently have the same set of users, and we would like to understand why circuit utilisation has increased compared to previous months.
+
+Could you please jointly investigate and provide clarification on the following:
+
+1. What is causing the increase in circuit utilisation?
+2. When did the utilisation start increasing?
+3. Can we compare the current bandwidth utilisation with previous months?
+4. Is there any increase in traffic from Bloomberg applications, market data feeds or background services?
+5. Are there any packet drops, latency or network congestion?
+6. Can we identify the specific users, applications or services contributing to the increased utilisation?
+7. Is a circuit upgrade the only solution, or can the issue be addressed through optimisation?
+
+We request both teams to perform a detailed 5 Whys root cause analysis and share the supporting utilisation graphs and technical findings.
+
+Our objective is to identify why the utilisation has increased and implement the appropriate permanent solution rather than proceeding with a capacity upgrade without understanding the root cause.
+
+Your support is appreciated.
+
+5. My Recommendation as an IT Project Manager
+
+I would not immediately approve the circuit upgrade without understanding these three things:
+
+Investigation	Expected outcome
+Historical utilisation comparison	Identify when and how utilisation increased.
+Traffic analysis	Identify what is consuming additional bandwidth.
+Capacity analysis	Confirm whether the existing circuit capacity is genuinely insufficient.
+
+One important point
+
+Same number of users does not necessarily mean same bandwidth consumption.
+
+For example:
+
+* Users may be receiving more market data.
+* Bloomberg applications may be downloading additional data.
+* More market data subscriptions may have been enabled.
+* Application behaviour or configuration may have changed.
+* Background services may be consuming additional bandwidth.
+
+These are possibilities to investigate, not established causes.
+
+What I would like to establish
+
+The final RCA should clearly answer:
+
+1. What changed?
+2. When did it change?
+3. Why did it change?
+4. Who or what is responsible for the additional traffic?
+5. What is the permanent solution?
+
+My advice: Keep the circuit upgrade as a possible solution, not the assumed root cause. First establish the reason for the increased utilisation using historical network data and Bloomberg traffic analysis.
+
+
+
+
+
+ the corrected and professional version:
 
 Hi Fahad/Stanley,
 
